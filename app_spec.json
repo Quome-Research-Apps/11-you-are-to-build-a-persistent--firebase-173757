@@ -1,0 +1,1 @@
+{"name": "11-you-are-to-build-a-persistent--firebase-173757", "spec": {"port": 8000, "containers": [{"image": "", "name": "11-you-are-to-build-a-persistent--firebase-173757", "port": 8000, "registry_secret": "benchmarks-docker-credentials"}]}}
